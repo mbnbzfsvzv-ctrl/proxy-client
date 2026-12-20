@@ -1,932 +1,932 @@
 [
   {
     "id": "module-001",
-    "name": "Compact cards",
-    "category": "Interface"
+    "name": "Fly",
+    "category": "PvP"
   },
   {
     "id": "module-002",
-    "name": "Large touch targets",
-    "category": "Interface"
+    "name": "KillAura",
+    "category": "PvP"
   },
   {
     "id": "module-003",
-    "name": "Reduced motion",
-    "category": "Interface"
+    "name": "AimAssist",
+    "category": "PvP"
   },
   {
     "id": "module-004",
-    "name": "High contrast",
-    "category": "Interface"
+    "name": "AutoClicker",
+    "category": "PvP"
   },
   {
     "id": "module-005",
-    "name": "Show module descriptions",
-    "category": "Interface"
+    "name": "Reach",
+    "category": "PvP"
   },
   {
     "id": "module-006",
-    "name": "Show category headings",
-    "category": "Interface"
+    "name": "Velocity",
+    "category": "PvP"
   },
   {
     "id": "module-007",
-    "name": "Sticky navigation",
-    "category": "Interface"
+    "name": "Criticals",
+    "category": "PvP"
   },
   {
     "id": "module-008",
-    "name": "Compact navigation",
-    "category": "Interface"
+    "name": "Hitbox",
+    "category": "PvP"
   },
   {
     "id": "module-009",
-    "name": "Haptic feedback preference",
-    "category": "Interface"
+    "name": "AntiKnockback",
+    "category": "PvP"
   },
   {
     "id": "module-010",
-    "name": "Landscape layout preference",
-    "category": "Interface"
+    "name": "AutoSprint",
+    "category": "PvP"
   },
   {
     "id": "module-011",
-    "name": "Show status badges",
-    "category": "Interface"
+    "name": "TargetHUD",
+    "category": "PvP"
   },
   {
     "id": "module-012",
-    "name": "Show connection banner",
-    "category": "Interface"
+    "name": "ComboCounter",
+    "category": "PvP"
   },
   {
     "id": "module-013",
-    "name": "Show quick actions",
-    "category": "Interface"
+    "name": "CPSCounter",
+    "category": "PvP"
   },
   {
     "id": "module-014",
-    "name": "Show module counts",
-    "category": "Interface"
+    "name": "AttackIndicator",
+    "category": "PvP"
   },
   {
     "id": "module-015",
-    "name": "Show empty-state tips",
-    "category": "Interface"
+    "name": "HitSound",
+    "category": "PvP"
   },
   {
     "id": "module-016",
-    "name": "Remember last tab",
-    "category": "Interface"
+    "name": "Crosshair",
+    "category": "PvP"
   },
   {
     "id": "module-017",
-    "name": "Confirm reset actions",
-    "category": "Interface"
+    "name": "ToggleSprint",
+    "category": "PvP"
   },
   {
     "id": "module-018",
-    "name": "Show tooltips",
-    "category": "Interface"
+    "name": "SprintReset",
+    "category": "PvP"
   },
   {
     "id": "module-019",
-    "name": "Use rounded panels",
-    "category": "Interface"
+    "name": "WTap Display",
+    "category": "PvP"
   },
   {
     "id": "module-020",
-    "name": "Use minimal panels",
-    "category": "Interface"
+    "name": "STap Display",
+    "category": "PvP"
   },
   {
     "id": "module-021",
-    "name": "Show section dividers",
-    "category": "Interface"
+    "name": "PotionStatus",
+    "category": "PvP"
   },
   {
     "id": "module-022",
-    "name": "Show icons",
-    "category": "Interface"
+    "name": "ArmorStatus",
+    "category": "PvP"
   },
   {
     "id": "module-023",
-    "name": "Show labels",
-    "category": "Interface"
+    "name": "DurabilityAlert",
+    "category": "PvP"
   },
   {
     "id": "module-024",
-    "name": "Show keyboard shortcuts",
-    "category": "Interface"
+    "name": "TotemCounter",
+    "category": "PvP"
   },
   {
     "id": "module-025",
-    "name": "Keep screen awake preference",
-    "category": "Interface"
+    "name": "PearlCooldown",
+    "category": "PvP"
   },
   {
     "id": "module-026",
-    "name": "Profile labels",
-    "category": "Server Profiles"
+    "name": "GappleTimer",
+    "category": "PvP"
   },
   {
     "id": "module-027",
-    "name": "Profile notes",
-    "category": "Server Profiles"
+    "name": "CombatTimer",
+    "category": "PvP"
   },
   {
     "id": "module-028",
-    "name": "Favourite profiles",
-    "category": "Server Profiles"
+    "name": "OpponentInfo",
+    "category": "PvP"
   },
   {
     "id": "module-029",
-    "name": "Sort profiles by name",
-    "category": "Server Profiles"
+    "name": "HitMarker",
+    "category": "PvP"
   },
   {
     "id": "module-030",
-    "name": "Sort profiles by recent use",
-    "category": "Server Profiles"
+    "name": "PvP HUD",
+    "category": "PvP"
   },
   {
     "id": "module-031",
-    "name": "Show server ports",
-    "category": "Server Profiles"
+    "name": "X-Ray",
+    "category": "Visual"
   },
   {
     "id": "module-032",
-    "name": "Show copied confirmation",
-    "category": "Server Profiles"
+    "name": "ESP",
+    "category": "Visual"
   },
   {
     "id": "module-033",
-    "name": "Validate hostname format",
-    "category": "Server Profiles"
+    "name": "Tracers",
+    "category": "Visual"
   },
   {
     "id": "module-034",
-    "name": "Remember last profile",
-    "category": "Server Profiles"
+    "name": "NameTags",
+    "category": "Visual"
   },
   {
     "id": "module-035",
-    "name": "Group profiles by tag",
-    "category": "Server Profiles"
+    "name": "Fullbright",
+    "category": "Visual"
   },
   {
     "id": "module-036",
-    "name": "Export profiles only",
-    "category": "Server Profiles"
+    "name": "EntityHighlight",
+    "category": "Visual"
   },
   {
     "id": "module-037",
-    "name": "Import profiles only",
-    "category": "Server Profiles"
+    "name": "StorageESP",
+    "category": "Visual"
   },
   {
     "id": "module-038",
-    "name": "Show profile timestamps",
-    "category": "Server Profiles"
+    "name": "PlayerESP",
+    "category": "Visual"
   },
   {
     "id": "module-039",
-    "name": "Show profile descriptions",
-    "category": "Server Profiles"
+    "name": "MobESP",
+    "category": "Visual"
   },
   {
     "id": "module-040",
-    "name": "Pin favourite profile",
-    "category": "Server Profiles"
+    "name": "ItemESP",
+    "category": "Visual"
   },
   {
     "id": "module-041",
-    "name": "Hide unused profiles",
-    "category": "Server Profiles"
+    "name": "DroppedItemLabels",
+    "category": "Visual"
   },
   {
     "id": "module-042",
-    "name": "Show connection instructions",
-    "category": "Server Profiles"
+    "name": "HealthTags",
+    "category": "Visual"
   },
   {
     "id": "module-043",
-    "name": "Show profile count",
-    "category": "Server Profiles"
+    "name": "DistanceTags",
+    "category": "Visual"
   },
   {
     "id": "module-044",
-    "name": "Warn about duplicate profiles",
-    "category": "Server Profiles"
+    "name": "DirectionArrows",
+    "category": "Visual"
   },
   {
     "id": "module-045",
-    "name": "Copy hostname only",
-    "category": "Server Profiles"
+    "name": "WaypointBeams",
+    "category": "Visual"
   },
   {
     "id": "module-046",
-    "name": "Copy address and port",
-    "category": "Server Profiles"
+    "name": "ChunkBorders",
+    "category": "Visual"
   },
   {
     "id": "module-047",
-    "name": "Show default Bedrock port",
-    "category": "Server Profiles"
+    "name": "LightLevel",
+    "category": "Visual"
   },
   {
     "id": "module-048",
-    "name": "Show profile tags",
-    "category": "Server Profiles"
+    "name": "CaveOverlay",
+    "category": "Visual"
   },
   {
     "id": "module-049",
-    "name": "Show app version",
-    "category": "Diagnostics"
+    "name": "OreOverlay",
+    "category": "Visual"
   },
   {
     "id": "module-050",
-    "name": "Show browser information",
-    "category": "Diagnostics"
+    "name": "BlockOutlines",
+    "category": "Visual"
   },
   {
     "id": "module-051",
-    "name": "Show storage estimate",
-    "category": "Diagnostics"
+    "name": "CustomCrosshair",
+    "category": "Visual"
   },
   {
     "id": "module-052",
-    "name": "Show last refresh time",
-    "category": "Diagnostics"
+    "name": "DamageTint",
+    "category": "Visual"
   },
   {
     "id": "module-053",
-    "name": "Show load status",
-    "category": "Diagnostics"
+    "name": "LowFire",
+    "category": "Visual"
   },
   {
     "id": "module-054",
-    "name": "Show offline status",
-    "category": "Diagnostics"
+    "name": "ClearWater",
+    "category": "Visual"
   },
   {
     "id": "module-055",
-    "name": "Show cache status",
-    "category": "Diagnostics"
+    "name": "NoHurtCam",
+    "category": "Visual"
   },
   {
     "id": "module-056",
-    "name": "Show diagnostic notes",
-    "category": "Diagnostics"
+    "name": "CameraView",
+    "category": "Visual"
   },
   {
     "id": "module-057",
-    "name": "Show page performance hint",
-    "category": "Diagnostics"
+    "name": "Zoom",
+    "category": "Visual"
   },
   {
     "id": "module-058",
-    "name": "Show module data status",
-    "category": "Diagnostics"
+    "name": "Coordinates",
+    "category": "Visual"
   },
   {
     "id": "module-059",
-    "name": "Show local storage status",
-    "category": "Diagnostics"
+    "name": "CompassHUD",
+    "category": "Visual"
   },
   {
     "id": "module-060",
-    "name": "Show export status",
-    "category": "Diagnostics"
+    "name": "Keystrokes",
+    "category": "Visual"
   },
   {
     "id": "module-061",
-    "name": "Show import status",
-    "category": "Diagnostics"
+    "name": "FPSDisplay",
+    "category": "Visual"
   },
   {
     "id": "module-062",
-    "name": "Show compatibility notes",
-    "category": "Diagnostics"
+    "name": "PingDisplay",
+    "category": "Visual"
   },
   {
     "id": "module-063",
-    "name": "Show troubleshooting tips",
-    "category": "Diagnostics"
+    "name": "BiomeDisplay",
+    "category": "Visual"
   },
   {
     "id": "module-064",
-    "name": "Show reload reminder",
-    "category": "Diagnostics"
+    "name": "ClockDisplay",
+    "category": "Visual"
   },
   {
     "id": "module-065",
-    "name": "Show network status label",
-    "category": "Diagnostics"
+    "name": "WeatherDisplay",
+    "category": "Visual"
   },
   {
     "id": "module-066",
-    "name": "Show error details",
-    "category": "Diagnostics"
+    "name": "StatusEffects",
+    "category": "Visual"
   },
   {
     "id": "module-067",
-    "name": "Show diagnostic summary",
-    "category": "Diagnostics"
+    "name": "ArmorHUD",
+    "category": "Visual"
   },
   {
     "id": "module-068",
-    "name": "Show app environment",
-    "category": "Diagnostics"
+    "name": "InventoryHUD",
+    "category": "Visual"
   },
   {
     "id": "module-069",
-    "name": "Show service worker status",
-    "category": "Diagnostics"
+    "name": "DurabilityHUD",
+    "category": "Visual"
   },
   {
     "id": "module-070",
-    "name": "Show data file path",
-    "category": "Diagnostics"
+    "name": "ScoreboardHUD",
+    "category": "Visual"
   },
   {
     "id": "module-071",
-    "name": "Show build information",
-    "category": "Diagnostics"
+    "name": "BossBarHUD",
+    "category": "Visual"
   },
   {
     "id": "module-072",
-    "name": "Dark theme preference",
-    "category": "Appearance"
+    "name": "MinimalParticles",
+    "category": "Visual"
   },
   {
     "id": "module-073",
-    "name": "Midnight theme preference",
-    "category": "Appearance"
+    "name": "ParticlePreview",
+    "category": "Visual"
   },
   {
     "id": "module-074",
-    "name": "Blue accent preference",
-    "category": "Appearance"
+    "name": "CustomNametags",
+    "category": "Visual"
   },
   {
     "id": "module-075",
-    "name": "Dim background preference",
-    "category": "Appearance"
+    "name": "EntityBoxes",
+    "category": "Visual"
   },
   {
     "id": "module-076",
-    "name": "Larger text preference",
-    "category": "Appearance"
+    "name": "LineOfSightIndicator",
+    "category": "Visual"
   },
   {
     "id": "module-077",
-    "name": "System font preference",
-    "category": "Appearance"
+    "name": "ScreenInfo",
+    "category": "Visual"
   },
   {
     "id": "module-078",
-    "name": "Monospace detail text",
-    "category": "Appearance"
+    "name": "VisualProfiles",
+    "category": "Visual"
   },
   {
     "id": "module-079",
-    "name": "Soft panel shadows",
-    "category": "Appearance"
+    "name": "BaseFinder",
+    "category": "World"
   },
   {
     "id": "module-080",
-    "name": "Flat panel style",
-    "category": "Appearance"
+    "name": "Chunk Finder",
+    "category": "World"
   },
   {
     "id": "module-081",
-    "name": "Thin borders",
-    "category": "Appearance"
+    "name": "Sus Chunk Detector",
+    "category": "World"
   },
   {
     "id": "module-082",
-    "name": "Bold headings",
-    "category": "Appearance"
+    "name": "Cave Finder",
+    "category": "World"
   },
   {
     "id": "module-083",
-    "name": "Muted descriptions",
-    "category": "Appearance"
+    "name": "Ore Finder",
+    "category": "World"
   },
   {
     "id": "module-084",
-    "name": "Show gradients",
-    "category": "Appearance"
+    "name": "Player Finder",
+    "category": "World"
   },
   {
     "id": "module-085",
-    "name": "Disable gradients",
-    "category": "Appearance"
+    "name": "Structure Finder",
+    "category": "World"
   },
   {
     "id": "module-086",
-    "name": "Compact spacing",
-    "category": "Appearance"
+    "name": "Spawner Finder",
+    "category": "World"
   },
   {
     "id": "module-087",
-    "name": "Comfortable spacing",
-    "category": "Appearance"
+    "name": "Portal Finder",
+    "category": "World"
   },
   {
     "id": "module-088",
-    "name": "Wide content preference",
-    "category": "Appearance"
+    "name": "Village Finder",
+    "category": "World"
   },
   {
     "id": "module-089",
-    "name": "Narrow content preference",
-    "category": "Appearance"
+    "name": "Stronghold Finder",
+    "category": "World"
   },
   {
     "id": "module-090",
-    "name": "Show decorative header",
-    "category": "Appearance"
+    "name": "Ancient City Finder",
+    "category": "World"
   },
   {
     "id": "module-091",
-    "name": "Minimal header",
-    "category": "Appearance"
+    "name": "Trail Finder",
+    "category": "World"
   },
   {
     "id": "module-092",
-    "name": "Show footer navigation",
-    "category": "Appearance"
+    "name": "Unusual Block Detector",
+    "category": "World"
   },
   {
     "id": "module-093",
-    "name": "Hide footer labels",
-    "category": "Appearance"
+    "name": "Chest Locator (manual)",
+    "category": "World"
   },
   {
     "id": "module-094",
-    "name": "Screen reader labels",
-    "category": "Accessibility"
+    "name": "Container Viewer (local)",
+    "category": "World"
   },
   {
     "id": "module-095",
-    "name": "Keyboard focus outlines",
-    "category": "Accessibility"
+    "name": "Block Inspector",
+    "category": "World"
   },
   {
     "id": "module-096",
-    "name": "Extra contrast",
-    "category": "Accessibility"
+    "name": "Chunk Inspector",
+    "category": "World"
   },
   {
     "id": "module-097",
-    "name": "Larger controls",
-    "category": "Accessibility"
+    "name": "Biome Finder",
+    "category": "World"
   },
   {
     "id": "module-098",
-    "name": "Larger body text",
-    "category": "Accessibility"
+    "name": "Seed Info",
+    "category": "World"
   },
   {
     "id": "module-099",
-    "name": "Reduce animation",
-    "category": "Accessibility"
+    "name": "World Info",
+    "category": "World"
   },
   {
     "id": "module-100",
-    "name": "Clear button labels",
-    "category": "Accessibility"
+    "name": "Spawn Coordinates",
+    "category": "World"
   },
   {
     "id": "module-101",
-    "name": "Descriptive toggle labels",
-    "category": "Accessibility"
+    "name": "Waypoint Manager",
+    "category": "World"
   },
   {
     "id": "module-102",
-    "name": "Readable line spacing",
-    "category": "Accessibility"
+    "name": "Map Pins",
+    "category": "World"
   },
   {
     "id": "module-103",
-    "name": "Avoid colour-only status",
-    "category": "Accessibility"
+    "name": "Region Notes",
+    "category": "World"
   },
   {
     "id": "module-104",
-    "name": "Show accessibility notes",
-    "category": "Accessibility"
+    "name": "Build Planner",
+    "category": "World"
   },
   {
     "id": "module-105",
-    "name": "Simple wording",
-    "category": "Accessibility"
+    "name": "Schematic Viewer",
+    "category": "World"
   },
   {
     "id": "module-106",
-    "name": "Keep controls separated",
-    "category": "Accessibility"
+    "name": "Block Palette",
+    "category": "World"
   },
   {
     "id": "module-107",
-    "name": "Show focus indicator",
-    "category": "Accessibility"
+    "name": "Terrain Preview",
+    "category": "World"
   },
   {
     "id": "module-108",
-    "name": "Large search field",
-    "category": "Accessibility"
+    "name": "Heightmap Viewer",
+    "category": "World"
   },
   {
     "id": "module-109",
-    "name": "Large dropdown field",
-    "category": "Accessibility"
+    "name": "Light Map",
+    "category": "World"
   },
   {
     "id": "module-110",
-    "name": "Announce status changes",
-    "category": "Accessibility"
+    "name": "Slime Chunk Info",
+    "category": "World"
   },
   {
     "id": "module-111",
-    "name": "Show text status",
-    "category": "Accessibility"
+    "name": "Spawnable Area Preview",
+    "category": "World"
   },
   {
     "id": "module-112",
-    "name": "Use accessible spacing",
-    "category": "Accessibility"
+    "name": "Ore Distribution Guide",
+    "category": "World"
   },
   {
     "id": "module-113",
-    "name": "Accessible navigation",
-    "category": "Accessibility"
+    "name": "Structure Notes",
+    "category": "World"
   },
   {
     "id": "module-114",
-    "name": "Local-only data reminder",
-    "category": "Privacy and Data"
+    "name": "Exploration Log",
+    "category": "World"
   },
   {
     "id": "module-115",
-    "name": "Backup reminder",
-    "category": "Privacy and Data"
+    "name": "Base Checklist",
+    "category": "World"
   },
   {
     "id": "module-116",
-    "name": "Export reminder",
-    "category": "Privacy and Data"
+    "name": "Chunk Notes",
+    "category": "World"
   },
   {
     "id": "module-117",
-    "name": "Import reminder",
-    "category": "Privacy and Data"
+    "name": "World Markers",
+    "category": "World"
   },
   {
     "id": "module-118",
-    "name": "Confirm data reset",
-    "category": "Privacy and Data"
+    "name": "Nearby Landmark Notes",
+    "category": "World"
   },
   {
     "id": "module-119",
-    "name": "Show storage information",
-    "category": "Privacy and Data"
+    "name": "Portal Calculator",
+    "category": "World"
   },
   {
     "id": "module-120",
-    "name": "Show privacy notice",
-    "category": "Privacy and Data"
+    "name": "Coordinate Converter",
+    "category": "World"
   },
   {
     "id": "module-121",
-    "name": "Hide profile details on home",
-    "category": "Privacy and Data"
+    "name": "Distance Calculator",
+    "category": "World"
   },
   {
     "id": "module-122",
-    "name": "Mask profile host display",
-    "category": "Privacy and Data"
+    "name": "Nether Coordinate Helper",
+    "category": "World"
   },
   {
     "id": "module-123",
-    "name": "Clear search on tab change",
-    "category": "Privacy and Data"
+    "name": "Map Grid",
+    "category": "World"
   },
   {
     "id": "module-124",
-    "name": "Remember search preference",
-    "category": "Privacy and Data"
+    "name": "Region Browser",
+    "category": "World"
   },
   {
     "id": "module-125",
-    "name": "Show data location",
-    "category": "Privacy and Data"
+    "name": "Chunk History (manual)",
+    "category": "World"
   },
   {
     "id": "module-126",
-    "name": "Show backup date",
-    "category": "Privacy and Data"
+    "name": "World Scanner UI (demo)",
+    "category": "World"
   },
   {
     "id": "module-127",
-    "name": "Warn before overwrite",
-    "category": "Privacy and Data"
+    "name": "AutoTool (demo)",
+    "category": "Utility"
   },
   {
     "id": "module-128",
-    "name": "Show local storage note",
-    "category": "Privacy and Data"
+    "name": "Inventory Profiles",
+    "category": "Utility"
   },
   {
     "id": "module-129",
-    "name": "Do not auto-fill profile fields",
-    "category": "Privacy and Data"
+    "name": "Hotbar Profiles",
+    "category": "Utility"
   },
   {
     "id": "module-130",
-    "name": "Show privacy status",
-    "category": "Privacy and Data"
+    "name": "Quick Notes",
+    "category": "Utility"
   },
   {
     "id": "module-131",
-    "name": "Show data handling notes",
-    "category": "Privacy and Data"
+    "name": "Session Timer",
+    "category": "Utility"
   },
   {
     "id": "module-132",
-    "name": "Module search",
-    "category": "Utilities"
+    "name": "Playtime Tracker",
+    "category": "Utility"
   },
   {
     "id": "module-133",
-    "name": "Category filter",
-    "category": "Utilities"
+    "name": "Screenshot Notes",
+    "category": "Utility"
   },
   {
     "id": "module-134",
-    "name": "Sort modules alphabetically",
-    "category": "Utilities"
+    "name": "Clipboard Helper",
+    "category": "Utility"
   },
   {
     "id": "module-135",
-    "name": "Show enabled modules first",
-    "category": "Utilities"
+    "name": "Command Reference",
+    "category": "Utility"
   },
   {
     "id": "module-136",
-    "name": "Show disabled modules first",
-    "category": "Utilities"
+    "name": "Settings Profiles",
+    "category": "Utility"
   },
   {
     "id": "module-137",
-    "name": "Show enabled count",
-    "category": "Utilities"
+    "name": "Module Search",
+    "category": "Utility"
   },
   {
     "id": "module-138",
-    "name": "Show total count",
-    "category": "Utilities"
+    "name": "Module Categories",
+    "category": "Utility"
   },
   {
     "id": "module-139",
-    "name": "Copy module list",
-    "category": "Utilities"
+    "name": "Keybind Reference",
+    "category": "Utility"
   },
   {
     "id": "module-140",
-    "name": "Export module preferences",
-    "category": "Utilities"
+    "name": "Touch Layout Guide",
+    "category": "Utility"
   },
   {
     "id": "module-141",
-    "name": "Import module preferences",
-    "category": "Utilities"
+    "name": "HUD Editor (preview)",
+    "category": "Utility"
   },
   {
     "id": "module-142",
-    "name": "Reset module preferences",
-    "category": "Utilities"
+    "name": "Theme Selector",
+    "category": "Utility"
   },
   {
     "id": "module-143",
-    "name": "Show module descriptions",
-    "category": "Utilities"
+    "name": "Accent Colour",
+    "category": "Utility"
   },
   {
     "id": "module-144",
-    "name": "Filter favourites",
-    "category": "Utilities"
+    "name": "Compact Mode",
+    "category": "Utility"
   },
   {
     "id": "module-145",
-    "name": "Favourite modules",
-    "category": "Utilities"
+    "name": "Large Text",
+    "category": "Utility"
   },
   {
     "id": "module-146",
-    "name": "Pin modules",
-    "category": "Utilities"
+    "name": "Left-Handed Layout",
+    "category": "Utility"
   },
   {
     "id": "module-147",
-    "name": "Group modules by category",
-    "category": "Utilities"
+    "name": "Button Size",
+    "category": "Utility"
   },
   {
     "id": "module-148",
-    "name": "Show recently changed modules",
-    "category": "Utilities"
+    "name": "Panel Opacity",
+    "category": "Utility"
   },
   {
     "id": "module-149",
-    "name": "Show module change time",
-    "category": "Utilities"
+    "name": "Menu Position",
+    "category": "Utility"
   },
   {
     "id": "module-150",
-    "name": "Search profile names",
-    "category": "Utilities"
+    "name": "Menu Scale",
+    "category": "Utility"
   },
   {
     "id": "module-151",
-    "name": "Clear search button",
-    "category": "Utilities"
+    "name": "Profile Export",
+    "category": "Utility"
   },
   {
     "id": "module-152",
-    "name": "Show settings summary",
-    "category": "Utilities"
+    "name": "Profile Import",
+    "category": "Utility"
   },
   {
     "id": "module-153",
-    "name": "Show help tips",
-    "category": "Utilities"
+    "name": "Reset Preferences",
+    "category": "Utility"
   },
   {
     "id": "module-154",
-    "name": "Show release notes",
-    "category": "Utilities"
+    "name": "About Client",
+    "category": "Utility"
   },
   {
     "id": "module-155",
-    "name": "Show update notice",
-    "category": "Utilities"
+    "name": "Help Guide",
+    "category": "Utility"
   },
   {
     "id": "module-156",
-    "name": "Show welcome panel",
-    "category": "Interface"
+    "name": "Update Notes",
+    "category": "Utility"
   },
   {
     "id": "module-157",
-    "name": "Show connection workflow",
-    "category": "Interface"
+    "name": "Connection Notes",
+    "category": "Utility"
   },
   {
     "id": "module-158",
-    "name": "Show quick profile button",
-    "category": "Interface"
+    "name": "Server Notes",
+    "category": "Utility"
   },
   {
     "id": "module-159",
-    "name": "Show settings shortcut",
-    "category": "Interface"
+    "name": "Friend Notes",
+    "category": "Utility"
   },
   {
     "id": "module-160",
-    "name": "Show module category count",
-    "category": "Interface"
+    "name": "World Session Notes",
+    "category": "Utility"
   },
   {
     "id": "module-161",
-    "name": "Use single-column layout",
-    "category": "Interface"
+    "name": "Quick Calculator",
+    "category": "Utility"
   },
   {
     "id": "module-162",
-    "name": "Use expanded module rows",
-    "category": "Interface"
+    "name": "Coordinate Book",
+    "category": "Utility"
   },
   {
     "id": "module-163",
-    "name": "Show module IDs",
-    "category": "Interface"
+    "name": "Timer Widget",
+    "category": "Utility"
   },
   {
     "id": "module-164",
-    "name": "Show profile port separately",
-    "category": "Server Profiles"
+    "name": "Stopwatch",
+    "category": "Utility"
   },
   {
     "id": "module-165",
-    "name": "Show profile host separately",
-    "category": "Server Profiles"
+    "name": "Ping Notes",
+    "category": "Utility"
   },
   {
     "id": "module-166",
-    "name": "Add profile reminder",
-    "category": "Server Profiles"
+    "name": "FPS Notes",
+    "category": "Utility"
   },
   {
     "id": "module-167",
-    "name": "Show profile edit guidance",
-    "category": "Server Profiles"
+    "name": "Device Info",
+    "category": "Utility"
   },
   {
     "id": "module-168",
-    "name": "Sort favourites first",
-    "category": "Server Profiles"
+    "name": "Battery Display",
+    "category": "Utility"
   },
   {
     "id": "module-169",
-    "name": "Show profile validation help",
-    "category": "Server Profiles"
+    "name": "Touch Test",
+    "category": "Utility"
   },
   {
     "id": "module-170",
-    "name": "Show fetch failure hint",
-    "category": "Diagnostics"
+    "name": "UI Sound Toggle",
+    "category": "Utility"
   },
   {
     "id": "module-171",
-    "name": "Show JSON parse status",
-    "category": "Diagnostics"
+    "name": "Animation Toggle",
+    "category": "Utility"
   },
   {
     "id": "module-172",
-    "name": "Show last successful load",
-    "category": "Diagnostics"
+    "name": "Reduced Motion",
+    "category": "Utility"
   },
   {
     "id": "module-173",
-    "name": "Show app readiness status",
-    "category": "Diagnostics"
+    "name": "Accessibility Options",
+    "category": "Utility"
   },
   {
     "id": "module-174",
-    "name": "Use extra-small spacing",
-    "category": "Appearance"
+    "name": "Privacy Info",
+    "category": "Utility"
   },
   {
     "id": "module-175",
-    "name": "Use extra-large spacing",
-    "category": "Appearance"
+    "name": "Credits",
+    "category": "Utility"
   },
   {
     "id": "module-176",
-    "name": "Use subtle separators",
-    "category": "Appearance"
+    "name": "Custom Module 40",
+    "category": "Utility"
   },
   {
     "id": "module-177",
-    "name": "Use stronger separators",
-    "category": "Appearance"
+    "name": "Custom Module 41",
+    "category": "Utility"
   },
   {
     "id": "module-178",
-    "name": "Keep text scalable",
-    "category": "Accessibility"
+    "name": "Custom Module 42",
+    "category": "Utility"
   },
   {
     "id": "module-179",
-    "name": "Show plain-text status",
-    "category": "Accessibility"
+    "name": "Custom Module 43",
+    "category": "Utility"
   },
   {
     "id": "module-180",
-    "name": "Use descriptive section titles",
-    "category": "Accessibility"
+    "name": "Custom Module 44",
+    "category": "Utility"
   },
   {
     "id": "module-181",
-    "name": "Show export instructions",
-    "category": "Privacy and Data"
+    "name": "Custom Module 45",
+    "category": "Utility"
   },
   {
     "id": "module-182",
-    "name": "Show import instructions",
-    "category": "Privacy and Data"
+    "name": "Custom Module 46",
+    "category": "Utility"
   },
   {
     "id": "module-183",
-    "name": "Show reset warning",
-    "category": "Privacy and Data"
+    "name": "Custom Module 47",
+    "category": "Utility"
   },
   {
     "id": "module-184",
-    "name": "Clear module filters",
-    "category": "Utilities"
+    "name": "Custom Module 48",
+    "category": "Utility"
   },
   {
     "id": "module-185",
-    "name": "Show module library help",
-    "category": "Utilities"
+    "name": "Custom Module 49",
+    "category": "Utility"
   },
   {
     "id": "module-186",
-    "name": "Show category descriptions",
-    "category": "Utilities"
+    "name": "Custom Module 50",
+    "category": "Utility"
   }
 ]
