@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1018">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PROXY CLIENT">
+<link rel="manifest" href="manifest.webmanifest">
+<title>PROXY CLIENT · iPhone</title>
+<style>
+:root{color-scheme:dark;--bg:#080d14;--panel:#121c29;--panel2:#0d1621;--line:#26384d;--text:#eef5ff;--muted:#91a5bd;--blue:#398df0;--green:#4bd2a0;--amber:#e8b45b;--safe:env(safe-area-inset-bottom)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#14243a 0,#080d14 55%);color:var(--text);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100vh}
+header{position:sticky;top:0;z-index:5;padding:calc(env(safe-area-inset-top) + 12px) 17px 13px;background:#080d14eF;backdrop-filter:blur(18px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;letter-spacing:1.5px;font-size:17px}.sub{font-size:10px;color:var(--muted);letter-spacing:1.3px;margin-top:3px}
+.status{font-size:11px;border:1px solid #6b5429;color:#f1c879;background:#2b2112;padding:6px 9px;border-radius:99px}
+main{max-width:760px;margin:auto;padding:16px 14px calc(90px + var(--safe))}
+.hero{padding:19px;border:1px solid #29476a;border-radius:19px;background:linear-gradient(135deg,#142d49,#111c2a 65%,#142131);box-shadow:0 12px 35px #0005}
+h1{font-size:23px;margin:0 0 5px}.muted{color:var(--muted);line-height:1.45}.eyebrow{font-size:10px;color:#83baff;letter-spacing:1.5px;font-weight:800}
+.warning{margin-top:13px;padding:11px 12px;border-radius:11px;background:#302514;border:1px solid #6a512b;color:#f0d5a1;font-size:12px;line-height:1.45}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:8;padding:9px 7px calc(8px + var(--safe));background:#0b121dee;backdrop-filter:blur(18px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.nav button{border:0;background:transparent;color:var(--muted);padding:8px 2px;border-radius:10px;font-size:10px}.nav button b{display:block;font-size:18px;margin-bottom:3px}.nav button.active{background:#173253;color:#a9d0ff}
+.page{display:none}.page.active{display:block}
+.card{background:linear-gradient(160deg,#14202e,#101925);border:1px solid var(--line);border-radius:16px;padding:15px;margin-top:13px}
+.card h2{font-size:15px;margin:0 0 12px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:13px}
+.stat{background:#0b1420;border:1px solid var(--line);border-radius:12px;padding:12px}.stat small{display:block;color:var(--muted)}.stat strong{display:block;font-size:20px;margin-top:5px}
+.btn{background:#1b5da3;border:1px solid #3987d6;color:white;padding:11px 13px;border-radius:10px;font-weight:700}.btn.secondary{background:#1a2737;border-color:#354a62}.btn.danger{background:#482126;border-color:#783b43}
+input,select{width:100%;background:#09121d;border:1px solid #34475d;border-radius:10px;padding:12px;color:var(--text);font:inherit;margin:5px 0 10px}
+label{font-size:12px;color:#b9c9dc}.formrow{display:grid;grid-template-columns:1fr 100px;gap:8px}.profile{border:1px solid var(--line);background:#0c1622;padding:12px;border-radius:12px;margin-top:9px}
+.profile strong{display:block}.profile small{color:var(--muted)}.profile-actions{display:flex;gap:7px;margin-top:10px}
+.searchrow{display:flex;gap:8px}.searchrow input{margin:0}.count{color:var(--muted);font-size:11px;white-space:nowrap;align-self:center}
+.cathead{font-size:11px;letter-spacing:1.2px;color:#8fc1ff;text-transform:uppercase;margin:17px 0 8px}
+.module{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0b1520;border:1px solid #24364a;border-radius:11px;padding:11px;margin:7px 0}
+.module small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
+.toggle{width:44px;height:26px;border:0;border-radius:99px;background:#3b4b60;padding:3px;flex:none}
+.toggle:after{content:"";display:block;width:20px;height:20px;border-radius:50%;background:white;transition:.15s}
+.toggle.on{background:#2378c9}.toggle.on:after{transform:translateX(18px)}
+.note{font-size:12px;color:var(--muted);line-height:1.5}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:85px;background:#20334a;border:1px solid #426487;border-radius:99px;padding:10px 15px;display:none;z-index:10;font-size:12px}
+@media(min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header><div><div class="logo">PROXY CLIENT</div><div class="sub">IPHONE COMPANION · ALPHA 0.3</div></div><div class="status">HOST NOT CONNECTED</div></header>
+<main>
+<section class="page active" id="home">
+ <div class="hero"><div class="eyebrow">COMPANION CONTROL</div><h1>Your Bedrock control centre.</h1><div class="muted">Manage saved server details, companion settings and diagnostics from your iPhone.</div>
+ <div class="warning"><b>iPhone-only mode:</b> this build is a local companion interface. iOS cannot reliably keep this browser page running as an always-on UDP proxy. A separate supported host is still required for live packet relay.</div></div>
+ <div class="stats">
+  <div class="stat"><small>Saved profiles</small><strong id="homeProfiles">0</strong></div>
+  <div class="stat"><small>Modules enabled</small><strong id="homeModules">0 / 186</strong></div>
+  <div class="stat"><small>Proxy host</small><strong style="font-size:14px">Not connected</strong></div>
+  <div class="stat"><small>App mode</small><strong style="font-size:14px">Local companion</strong></div>
+ </div>
+ <div class="card"><h2>Quick actions</h2><div class="formrow"><button class="btn" onclick="showPage('profiles')">Server profiles</button><button class="btn secondary" onclick="showPage('modules')">Modules</button></div><button class="btn secondary" style="width:100%;margin-top:8px" onclick="showPage('settings')">Companion settings</button></div>
+ <div class="card"><h2>Connection workflow</h2><div class="note">1. Save the address of a Bedrock server you are allowed to use.<br>2. Run a compatible proxy host on another supported device.<br>3. Configure a console only if its Minecraft version and network settings permit a custom server destination.<br>4. Use this iPhone companion to manage your profiles and module preferences.</div></div>
+</section>
+<section class="page" id="profiles">
+ <div class="card"><h2>Add server profile</h2>
+ <label for="pname">Profile name</label><input id="pname" placeholder="My Bedrock server" maxlength="50">
+ <label for="phost">Server hostname or IP</label><input id="phost" placeholder="example.net">
+ <div class="formrow"><div><label for="pport">Port</label><input id="pport" type="number" min="1" max="65535" value="19132"></div><div style="display:flex;align-items:end"><button class="btn" style="width:100%;margin-bottom:10px" onclick="addProfile()">Save</button></div></div>
+ <p class="note">Profiles are stored on this device in Safari's local storage. They do not connect to a server by themselves.</p></div>
+ <div class="card"><h2>Saved profiles</h2><div id="profileList" class="empty">No profiles saved.</div></div>
+</section>
+<section class="page" id="modules">
+ <div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">Module library</h2><span class="count" id="moduleCount">0 / 186 enabled</span></div>
+ <p class="note">These switches configure companion-side utilities and interface preferences. They do not inject into Minecraft or activate gameplay cheats.</p>
+ <div class="searchrow"><input id="moduleSearch" placeholder="Search modules…" oninput="renderModules()"><select id="categoryFilter" onchange="renderModules()" style="max-width:125px"><option value="">All</option></select></div>
+ <div id="moduleList"></div></div>
+</section>
+<section class="page" id="settings">
+ <div class="card"><h2>Companion settings</h2>
+ <label for="theme">Appearance</label><select id="theme" onchange="saveSetting('theme',this.value)"><option value="dark">Dark</option><option value="midnight">Midnight blue</option></select>
+ <label for="refresh">Dashboard refresh preference</label><select id="refresh" onchange="saveSetting('refresh',this.value)"><option value="manual">Manual</option><option value="10">10 seconds (when connected)</option><option value="30">30 seconds (when connected)</option></select>
+ <hr><button class="btn secondary" style="width:100%" onclick="exportData()">Export settings backup</button>
+ <button class="btn secondary" style="width:100%;margin-top:8px" onclick="document.getElementById('importFile').click()">Import settings backup</button><input id="importFile" type="file" accept="application/json" hidden onchange="importData(event)">
+ <button class="btn danger" style="width:100%;margin-top:8px" onclick="resetData()">Reset local data</button>
+ </div>
+ <div class="card"><h2>Device compatibility</h2><p class="note">Designed for iPhone 16 and Safari. Add to Home Screen provides an app-like shortcut. This web app cannot bypass iOS background execution limits or create an Xbox/Microsoft Friends session.</p></div>
+</section>
+</main>
+<nav class="nav">
+ <button class="active" data-page="home"><b>⌂</b>Home</button>
+ <button data-page="profiles"><b>⇄</b>Servers</button>
+ <button data-page="modules"><b>☷</b>Modules</button>
+ <button data-page="settings"><b>⚙</b>Settings</button>
+</nav>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='proxy-client-iphone-v03';
+let state={profiles:[],modules:{},settings:{theme:'dark',refresh:'manual'}};
+let moduleDefs=[];
+function toast(s){let t=document.getElementById('toast');t.textContent=s;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2200)}
+function load(){try{let saved=JSON.parse(localStorage.getItem(KEY)||'{}');state={...state,...saved,settings:{...state.settings,...saved.settings}}}catch(e){}}
+function save(){localStorage.setItem(KEY,JSON.stringify(state));updateCounts()}
+function updateCounts(){let n=Object.values(state.modules).filter(Boolean).length;document.getElementById('homeProfiles').textContent=state.profiles.length;document.getElementById('homeModules').textContent=n+' / 186';document.getElementById('moduleCount').textContent=n+' / 186 enabled'}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='profiles')renderProfiles();if(id==='modules')renderModules()}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function addProfile(){let name=pname.value.trim(),host=phost.value.trim(),port=Number(pport.value);if(!name||!host||!Number.isInteger(port)||port<1||port>65535){toast('Enter a name, host and valid port');return}state.profiles.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),name,host,port});save();pname.value='';phost.value='';renderProfiles();toast('Profile saved on this iPhone')}
+function renderProfiles(){let el=document.getElementById('profileList');if(!state.profiles.length){el.innerHTML='<div class="empty">No profiles saved.</div>';return}el.innerHTML=state.profiles.map(p=>`<div class="profile"><strong>${esc(p.name)}</strong><small>${esc(p.host)}:${p.port}</small><div class="profile-actions"><button class="btn secondary" onclick="copyProfile('${p.id}')">Copy details</button><button class="btn danger" onclick="deleteProfile('${p.id}')">Delete</button></div></div>`).join('')}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function deleteProfile(id){state.profiles=state.profiles.filter(p=>p.id!==id);save();renderProfiles();toast('Profile deleted')}
+async function copyProfile(id){let p=state.profiles.find(x=>x.id===id);try{await navigator.clipboard.writeText(`${p.name}\\n${p.host}:${p.port}`);toast('Connection details copied')}catch(e){toast(`${p.host}:${p.port}`)}}
+async function loadModules(){try{let r=await fetch('assets/modules.json');moduleDefs=await r.json()}catch(e){moduleDefs=[]}let cats=[...new Set(moduleDefs.map(m=>m.category))];categoryFilter.innerHTML='<option value="">All</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');renderModules();updateCounts()}
+function renderModules(){let q=moduleSearch.value.toLowerCase(),cat=categoryFilter.value;let filtered=moduleDefs.filter(m=>(!cat||m.category===cat)&&m.name.toLowerCase().includes(q));let groups={};filtered.forEach(m=>(groups[m.category]??=[]).push(m));moduleList.innerHTML=Object.entries(groups).map(([c,items])=>`<div class="cathead">${esc(c)}</div>${items.map(m=>{let on=!!state.modules[m.id];return `<div class="module"><div>${esc(m.name)}<small>Companion utility</small></div><button class="toggle ${on?'on':''}" aria-label="Toggle ${esc(m.name)}" aria-pressed="${on}" onclick="toggleModule('${m.id}')"></button></div>`}).join('')}`).join('')||'<div class="empty">No matching modules.</div>';updateCounts()}
+function toggleModule(id){state.modules[id]=!state.modules[id];save();renderModules()}
+function saveSetting(k,v){state.settings[k]=v;save();toast('Preference saved')}
+function exportData(){let blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='proxy-client-iphone-backup.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.profiles)||typeof x.modules!=='object')throw Error();state={...state,...x};save();renderProfiles();renderModules();toast('Backup imported')}catch(err){toast('Invalid backup file')}};r.readAsText(f)}
+function resetData(){if(!confirm('Delete all saved profiles and module preferences on this iPhone?'))return;localStorage.removeItem(KEY);state={profiles:[],modules:{},settings:{theme:'dark',refresh:'manual'}};save();renderProfiles();renderModules();toast('Local data reset')}
+load();loadModules();renderProfiles();updateCounts();
+if('serviceWorker' in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>

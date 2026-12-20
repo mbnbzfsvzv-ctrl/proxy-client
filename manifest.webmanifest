@@ -1,0 +1,9 @@
+{
+  "name": "PROXY CLIENT iPhone Companion",
+  "short_name": "PROXY CLIENT",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080d14",
+  "theme_color": "#0b1018",
+  "description": "Minecraft Bedrock companion dashboard and module settings."
+}
