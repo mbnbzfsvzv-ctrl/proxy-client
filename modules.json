@@ -1,0 +1,1118 @@
+[
+  {
+    "id": "connection_001",
+    "name": "Connection Status",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_002",
+    "name": "Server Profiles",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_003",
+    "name": "Recent Servers",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_004",
+    "name": "Favorite Servers",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_005",
+    "name": "Ping Monitor",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_006",
+    "name": "Packet Counters",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_007",
+    "name": "Bandwidth Monitor",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_008",
+    "name": "Reconnect Reminder",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_009",
+    "name": "Connection Notes",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_010",
+    "name": "Local Address Display",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_011",
+    "name": "Upstream Address Display",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_012",
+    "name": "Port Status",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_013",
+    "name": "Session Timer",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_014",
+    "name": "Connection Diagnostics",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_015",
+    "name": "Route Overview",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_016",
+    "name": "Network Interface Info",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_017",
+    "name": "DNS Lookup Helper",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_018",
+    "name": "Connection Log",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_019",
+    "name": "Export Diagnostics",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "connection_020",
+    "name": "Import Profiles",
+    "category": "Connection",
+    "enabled": false
+  },
+  {
+    "id": "interface_021",
+    "name": "Dark Theme",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_022",
+    "name": "Light Theme",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_023",
+    "name": "Compact Layout",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_024",
+    "name": "Large Text",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_025",
+    "name": "High Contrast",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_026",
+    "name": "Accent Color",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_027",
+    "name": "Sidebar Navigation",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_028",
+    "name": "Module Search",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_029",
+    "name": "Category Filters",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_030",
+    "name": "Favorite Modules",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_031",
+    "name": "Pinned Modules",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_032",
+    "name": "Recently Used Modules",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_033",
+    "name": "Reset Layout",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_034",
+    "name": "Show Tooltips",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_035",
+    "name": "Reduced Motion",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_036",
+    "name": "Status Indicators",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_037",
+    "name": "12-Hour Clock",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_038",
+    "name": "24-Hour Clock",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_039",
+    "name": "Dashboard Refresh",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "interface_040",
+    "name": "Keyboard Shortcuts",
+    "category": "Interface",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_041",
+    "name": "Latency Sampling",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_042",
+    "name": "Jitter Sampling",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_043",
+    "name": "Packet Rate",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_044",
+    "name": "Byte Rate",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_045",
+    "name": "Uptime Counter",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_046",
+    "name": "Error Counter",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_047",
+    "name": "Client Count",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_048",
+    "name": "Connection Timeline",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_049",
+    "name": "Event Log",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_050",
+    "name": "Log Search",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_051",
+    "name": "Log Export",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_052",
+    "name": "JSON Status Endpoint",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_053",
+    "name": "Health Check",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_054",
+    "name": "Socket Status",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_055",
+    "name": "Port Conflict Check",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_056",
+    "name": "Localhost Test",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_057",
+    "name": "DNS Resolution Test",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_058",
+    "name": "Route Test Notes",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_059",
+    "name": "Diagnostic Snapshot",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "diagnostics_060",
+    "name": "System Information",
+    "category": "Diagnostics",
+    "enabled": false
+  },
+  {
+    "id": "server tools_061",
+    "name": "Server Profile Editor",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_062",
+    "name": "Server Name Labels",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_063",
+    "name": "Server Address Book",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_064",
+    "name": "Default Port Preset",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_065",
+    "name": "Custom Port Preset",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_066",
+    "name": "Server Notes",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_067",
+    "name": "Server Tags",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_068",
+    "name": "Server Search",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_069",
+    "name": "Profile Duplicate",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_070",
+    "name": "Profile Rename",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_071",
+    "name": "Profile Delete",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_072",
+    "name": "Profile Export",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_073",
+    "name": "Profile Import",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_074",
+    "name": "Last Connected",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_075",
+    "name": "Server Status Notes",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_076",
+    "name": "Maintenance Reminder",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_077",
+    "name": "Whitelist Notes",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_078",
+    "name": "Admin Contact Notes",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_079",
+    "name": "Backup Profile",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "server tools_080",
+    "name": "Restore Profile",
+    "category": "Server Tools",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_081",
+    "name": "Player Notes",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_082",
+    "name": "Session Checklist",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_083",
+    "name": "Allowed Player List",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_084",
+    "name": "Player List Import",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_085",
+    "name": "Player List Export",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_086",
+    "name": "Player Search",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_087",
+    "name": "Player Tags",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_088",
+    "name": "Player Count Display",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_089",
+    "name": "Session Summary",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_090",
+    "name": "Join Instructions",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_091",
+    "name": "Server Rules Panel",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_092",
+    "name": "Welcome Message Draft",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_093",
+    "name": "Moderator Notes",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_094",
+    "name": "Report Template",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_095",
+    "name": "Event Reminder",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_096",
+    "name": "Player Activity Notes",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_097",
+    "name": "Pinned Announcements",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_098",
+    "name": "Session Bookmark",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_099",
+    "name": "Copy Server Details",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "player utilities_100",
+    "name": "Share Connection Guide",
+    "category": "Player Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_101",
+    "name": "Coordinate Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_102",
+    "name": "Waypoint Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_103",
+    "name": "Build Checklist",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_104",
+    "name": "Resource Checklist",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_105",
+    "name": "World Session Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_106",
+    "name": "Seed Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_107",
+    "name": "Biome Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_108",
+    "name": "Structure Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_109",
+    "name": "Map Link Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_110",
+    "name": "Exploration Checklist",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_111",
+    "name": "Screenshot Checklist",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_112",
+    "name": "World Backup Reminder",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_113",
+    "name": "World Name Labels",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_114",
+    "name": "World Search",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_115",
+    "name": "World Tags",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_116",
+    "name": "World Notes Export",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_117",
+    "name": "World Notes Import",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_118",
+    "name": "Playtime Notes",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_119",
+    "name": "Project Checklist",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "world utilities_120",
+    "name": "World Session Bookmark",
+    "category": "World Utilities",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_121",
+    "name": "Readable Font",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_122",
+    "name": "Keyboard Navigation",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_123",
+    "name": "Screen Reader Labels",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_124",
+    "name": "Focus Highlight",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_125",
+    "name": "Color-Safe Status",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_126",
+    "name": "Reduced Animation",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_127",
+    "name": "Large Controls",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_128",
+    "name": "Simple Mode",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_129",
+    "name": "Persistent Help",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_130",
+    "name": "Inline Explanations",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_131",
+    "name": "Confirm Destructive Actions",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_132",
+    "name": "Undo Profile Changes",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_133",
+    "name": "Autosave Settings",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_134",
+    "name": "Clear Error Messages",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_135",
+    "name": "Accessible Tables",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_136",
+    "name": "Accessible Forms",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_137",
+    "name": "High Contrast Charts",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_138",
+    "name": "Text-Only Mode",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_139",
+    "name": "Hide Decorative Icons",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "accessibility_140",
+    "name": "Accessibility Checklist",
+    "category": "Accessibility",
+    "enabled": false
+  },
+  {
+    "id": "automation_141",
+    "name": "Auto Refresh Dashboard",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_142",
+    "name": "Refresh Interval",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_143",
+    "name": "Startup Instructions",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_144",
+    "name": "Stop Instructions",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_145",
+    "name": "Scheduled Reminder Notes",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_146",
+    "name": "Profile Startup Selection",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_147",
+    "name": "Diagnostic On Launch",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_148",
+    "name": "Export On Exit",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_149",
+    "name": "Session Duration Reminder",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_150",
+    "name": "Reconnect Checklist",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_151",
+    "name": "Backup Reminder",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_152",
+    "name": "Update Reminder",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_153",
+    "name": "Connection Checklist",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_154",
+    "name": "Preflight Checklist",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_155",
+    "name": "Post Session Checklist",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_156",
+    "name": "Auto Log Rotation",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_157",
+    "name": "Log Retention Setting",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_158",
+    "name": "Quiet Dashboard",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_159",
+    "name": "Status Polling",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "automation_160",
+    "name": "Automation Notes",
+    "category": "Automation",
+    "enabled": false
+  },
+  {
+    "id": "security_161",
+    "name": "Localhost Dashboard Mode",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_162",
+    "name": "LAN Dashboard Mode",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_163",
+    "name": "Dashboard Access Warning",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_164",
+    "name": "Private Network Reminder",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_165",
+    "name": "Firewall Checklist",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_166",
+    "name": "Trusted Server Notes",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_167",
+    "name": "Profile Data Backup",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_168",
+    "name": "Sensitive Log Warning",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_169",
+    "name": "Clear Recent History",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_170",
+    "name": "Clear Saved Profiles",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_171",
+    "name": "Configuration Validation",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_172",
+    "name": "Input Validation",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_173",
+    "name": "Safe Defaults",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_174",
+    "name": "No Public Exposure Reminder",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_175",
+    "name": "Permission Checklist",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_176",
+    "name": "Session Privacy Notes",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_177",
+    "name": "Export Review",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_178",
+    "name": "Import Review",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_179",
+    "name": "Security Checklist",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "security_180",
+    "name": "About Data Storage",
+    "category": "Security",
+    "enabled": false
+  },
+  {
+    "id": "miscellaneous_181",
+    "name": "About PROXY CLIENT",
+    "category": "Miscellaneous",
+    "enabled": false
+  },
+  {
+    "id": "miscellaneous_182",
+    "name": "Version Display",
+    "category": "Miscellaneous",
+    "enabled": false
+  },
+  {
+    "id": "miscellaneous_183",
+    "name": "Build Information",
+    "category": "Miscellaneous",
+    "enabled": false
+  },
+  {
+    "id": "miscellaneous_184",
+    "name": "Open Documentation",
+    "category": "Miscellaneous",
+    "enabled": false
+  },
+  {
+    "id": "miscellaneous_185",
+    "name": "Copy Support Bundle",
+    "category": "Miscellaneous",
+    "enabled": false
+  },
+  {
+    "id": "miscellaneous_186",
+    "name": "Feedback Notes",
+    "category": "Miscellaneous",
+    "enabled": false
+  }
+]
