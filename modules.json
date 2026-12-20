@@ -1,1118 +1,932 @@
 [
   {
-    "id": "connection_001",
-    "name": "Connection Status",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-001",
+    "name": "Fly",
+    "category": "PvP"
   },
   {
-    "id": "connection_002",
-    "name": "Server Profiles",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-002",
+    "name": "KillAura",
+    "category": "PvP"
   },
   {
-    "id": "connection_003",
-    "name": "Recent Servers",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-003",
+    "name": "AimAssist",
+    "category": "PvP"
   },
   {
-    "id": "connection_004",
-    "name": "Favorite Servers",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-004",
+    "name": "AutoClicker",
+    "category": "PvP"
   },
   {
-    "id": "connection_005",
-    "name": "Ping Monitor",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-005",
+    "name": "Reach",
+    "category": "PvP"
   },
   {
-    "id": "connection_006",
-    "name": "Packet Counters",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-006",
+    "name": "Velocity",
+    "category": "PvP"
   },
   {
-    "id": "connection_007",
-    "name": "Bandwidth Monitor",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-007",
+    "name": "Criticals",
+    "category": "PvP"
   },
   {
-    "id": "connection_008",
-    "name": "Reconnect Reminder",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-008",
+    "name": "Hitbox",
+    "category": "PvP"
   },
   {
-    "id": "connection_009",
-    "name": "Connection Notes",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-009",
+    "name": "AntiKnockback",
+    "category": "PvP"
   },
   {
-    "id": "connection_010",
-    "name": "Local Address Display",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-010",
+    "name": "AutoSprint",
+    "category": "PvP"
   },
   {
-    "id": "connection_011",
-    "name": "Upstream Address Display",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-011",
+    "name": "TargetHUD",
+    "category": "PvP"
   },
   {
-    "id": "connection_012",
-    "name": "Port Status",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-012",
+    "name": "ComboCounter",
+    "category": "PvP"
   },
   {
-    "id": "connection_013",
-    "name": "Session Timer",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-013",
+    "name": "CPSCounter",
+    "category": "PvP"
   },
   {
-    "id": "connection_014",
-    "name": "Connection Diagnostics",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-014",
+    "name": "AttackIndicator",
+    "category": "PvP"
   },
   {
-    "id": "connection_015",
-    "name": "Route Overview",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-015",
+    "name": "HitSound",
+    "category": "PvP"
   },
   {
-    "id": "connection_016",
-    "name": "Network Interface Info",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-016",
+    "name": "Crosshair",
+    "category": "PvP"
   },
   {
-    "id": "connection_017",
-    "name": "DNS Lookup Helper",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-017",
+    "name": "ToggleSprint",
+    "category": "PvP"
   },
   {
-    "id": "connection_018",
-    "name": "Connection Log",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-018",
+    "name": "SprintReset",
+    "category": "PvP"
   },
   {
-    "id": "connection_019",
-    "name": "Export Diagnostics",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-019",
+    "name": "WTap Display",
+    "category": "PvP"
   },
   {
-    "id": "connection_020",
-    "name": "Import Profiles",
-    "category": "Connection",
-    "enabled": false
+    "id": "module-020",
+    "name": "STap Display",
+    "category": "PvP"
   },
   {
-    "id": "interface_021",
-    "name": "Dark Theme",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-021",
+    "name": "PotionStatus",
+    "category": "PvP"
   },
   {
-    "id": "interface_022",
-    "name": "Light Theme",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-022",
+    "name": "ArmorStatus",
+    "category": "PvP"
   },
   {
-    "id": "interface_023",
-    "name": "Compact Layout",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-023",
+    "name": "DurabilityAlert",
+    "category": "PvP"
   },
   {
-    "id": "interface_024",
-    "name": "Large Text",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-024",
+    "name": "TotemCounter",
+    "category": "PvP"
   },
   {
-    "id": "interface_025",
-    "name": "High Contrast",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-025",
+    "name": "PearlCooldown",
+    "category": "PvP"
   },
   {
-    "id": "interface_026",
-    "name": "Accent Color",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-026",
+    "name": "GappleTimer",
+    "category": "PvP"
   },
   {
-    "id": "interface_027",
-    "name": "Sidebar Navigation",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-027",
+    "name": "CombatTimer",
+    "category": "PvP"
   },
   {
-    "id": "interface_028",
-    "name": "Module Search",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-028",
+    "name": "OpponentInfo",
+    "category": "PvP"
   },
   {
-    "id": "interface_029",
-    "name": "Category Filters",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-029",
+    "name": "HitMarker",
+    "category": "PvP"
   },
   {
-    "id": "interface_030",
-    "name": "Favorite Modules",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-030",
+    "name": "PvP HUD",
+    "category": "PvP"
   },
   {
-    "id": "interface_031",
-    "name": "Pinned Modules",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-031",
+    "name": "X-Ray",
+    "category": "Visual"
   },
   {
-    "id": "interface_032",
-    "name": "Recently Used Modules",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-032",
+    "name": "ESP",
+    "category": "Visual"
   },
   {
-    "id": "interface_033",
-    "name": "Reset Layout",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-033",
+    "name": "Tracers",
+    "category": "Visual"
   },
   {
-    "id": "interface_034",
-    "name": "Show Tooltips",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-034",
+    "name": "NameTags",
+    "category": "Visual"
   },
   {
-    "id": "interface_035",
-    "name": "Reduced Motion",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-035",
+    "name": "Fullbright",
+    "category": "Visual"
   },
   {
-    "id": "interface_036",
-    "name": "Status Indicators",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-036",
+    "name": "EntityHighlight",
+    "category": "Visual"
   },
   {
-    "id": "interface_037",
-    "name": "12-Hour Clock",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-037",
+    "name": "StorageESP",
+    "category": "Visual"
   },
   {
-    "id": "interface_038",
-    "name": "24-Hour Clock",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-038",
+    "name": "PlayerESP",
+    "category": "Visual"
   },
   {
-    "id": "interface_039",
-    "name": "Dashboard Refresh",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-039",
+    "name": "MobESP",
+    "category": "Visual"
   },
   {
-    "id": "interface_040",
-    "name": "Keyboard Shortcuts",
-    "category": "Interface",
-    "enabled": false
+    "id": "module-040",
+    "name": "ItemESP",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_041",
-    "name": "Latency Sampling",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-041",
+    "name": "DroppedItemLabels",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_042",
-    "name": "Jitter Sampling",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-042",
+    "name": "HealthTags",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_043",
-    "name": "Packet Rate",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-043",
+    "name": "DistanceTags",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_044",
-    "name": "Byte Rate",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-044",
+    "name": "DirectionArrows",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_045",
-    "name": "Uptime Counter",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-045",
+    "name": "WaypointBeams",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_046",
-    "name": "Error Counter",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-046",
+    "name": "ChunkBorders",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_047",
-    "name": "Client Count",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-047",
+    "name": "LightLevel",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_048",
-    "name": "Connection Timeline",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-048",
+    "name": "CaveOverlay",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_049",
-    "name": "Event Log",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-049",
+    "name": "OreOverlay",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_050",
-    "name": "Log Search",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-050",
+    "name": "BlockOutlines",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_051",
-    "name": "Log Export",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-051",
+    "name": "CustomCrosshair",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_052",
-    "name": "JSON Status Endpoint",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-052",
+    "name": "DamageTint",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_053",
-    "name": "Health Check",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-053",
+    "name": "LowFire",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_054",
-    "name": "Socket Status",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-054",
+    "name": "ClearWater",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_055",
-    "name": "Port Conflict Check",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-055",
+    "name": "NoHurtCam",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_056",
-    "name": "Localhost Test",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-056",
+    "name": "CameraView",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_057",
-    "name": "DNS Resolution Test",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-057",
+    "name": "Zoom",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_058",
-    "name": "Route Test Notes",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-058",
+    "name": "Coordinates",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_059",
-    "name": "Diagnostic Snapshot",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-059",
+    "name": "CompassHUD",
+    "category": "Visual"
   },
   {
-    "id": "diagnostics_060",
-    "name": "System Information",
-    "category": "Diagnostics",
-    "enabled": false
+    "id": "module-060",
+    "name": "Keystrokes",
+    "category": "Visual"
   },
   {
-    "id": "server tools_061",
-    "name": "Server Profile Editor",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-061",
+    "name": "FPSDisplay",
+    "category": "Visual"
   },
   {
-    "id": "server tools_062",
-    "name": "Server Name Labels",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-062",
+    "name": "PingDisplay",
+    "category": "Visual"
   },
   {
-    "id": "server tools_063",
-    "name": "Server Address Book",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-063",
+    "name": "BiomeDisplay",
+    "category": "Visual"
   },
   {
-    "id": "server tools_064",
-    "name": "Default Port Preset",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-064",
+    "name": "ClockDisplay",
+    "category": "Visual"
   },
   {
-    "id": "server tools_065",
-    "name": "Custom Port Preset",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-065",
+    "name": "WeatherDisplay",
+    "category": "Visual"
   },
   {
-    "id": "server tools_066",
-    "name": "Server Notes",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-066",
+    "name": "StatusEffects",
+    "category": "Visual"
   },
   {
-    "id": "server tools_067",
-    "name": "Server Tags",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-067",
+    "name": "ArmorHUD",
+    "category": "Visual"
   },
   {
-    "id": "server tools_068",
-    "name": "Server Search",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-068",
+    "name": "InventoryHUD",
+    "category": "Visual"
   },
   {
-    "id": "server tools_069",
-    "name": "Profile Duplicate",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-069",
+    "name": "DurabilityHUD",
+    "category": "Visual"
   },
   {
-    "id": "server tools_070",
-    "name": "Profile Rename",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-070",
+    "name": "ScoreboardHUD",
+    "category": "Visual"
   },
   {
-    "id": "server tools_071",
-    "name": "Profile Delete",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-071",
+    "name": "BossBarHUD",
+    "category": "Visual"
   },
   {
-    "id": "server tools_072",
-    "name": "Profile Export",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-072",
+    "name": "MinimalParticles",
+    "category": "Visual"
   },
   {
-    "id": "server tools_073",
-    "name": "Profile Import",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-073",
+    "name": "ParticlePreview",
+    "category": "Visual"
   },
   {
-    "id": "server tools_074",
-    "name": "Last Connected",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-074",
+    "name": "CustomNametags",
+    "category": "Visual"
   },
   {
-    "id": "server tools_075",
-    "name": "Server Status Notes",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-075",
+    "name": "EntityBoxes",
+    "category": "Visual"
   },
   {
-    "id": "server tools_076",
-    "name": "Maintenance Reminder",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-076",
+    "name": "LineOfSightIndicator",
+    "category": "Visual"
   },
   {
-    "id": "server tools_077",
-    "name": "Whitelist Notes",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-077",
+    "name": "ScreenInfo",
+    "category": "Visual"
   },
   {
-    "id": "server tools_078",
-    "name": "Admin Contact Notes",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-078",
+    "name": "VisualProfiles",
+    "category": "Visual"
   },
   {
-    "id": "server tools_079",
-    "name": "Backup Profile",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-079",
+    "name": "BaseFinder",
+    "category": "World"
   },
   {
-    "id": "server tools_080",
-    "name": "Restore Profile",
-    "category": "Server Tools",
-    "enabled": false
+    "id": "module-080",
+    "name": "Chunk Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_081",
-    "name": "Player Notes",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-081",
+    "name": "Sus Chunk Detector",
+    "category": "World"
   },
   {
-    "id": "player utilities_082",
-    "name": "Session Checklist",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-082",
+    "name": "Cave Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_083",
-    "name": "Allowed Player List",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-083",
+    "name": "Ore Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_084",
-    "name": "Player List Import",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-084",
+    "name": "Player Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_085",
-    "name": "Player List Export",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-085",
+    "name": "Structure Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_086",
-    "name": "Player Search",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-086",
+    "name": "Spawner Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_087",
-    "name": "Player Tags",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-087",
+    "name": "Portal Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_088",
-    "name": "Player Count Display",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-088",
+    "name": "Village Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_089",
-    "name": "Session Summary",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-089",
+    "name": "Stronghold Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_090",
-    "name": "Join Instructions",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-090",
+    "name": "Ancient City Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_091",
-    "name": "Server Rules Panel",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-091",
+    "name": "Trail Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_092",
-    "name": "Welcome Message Draft",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-092",
+    "name": "Unusual Block Detector",
+    "category": "World"
   },
   {
-    "id": "player utilities_093",
-    "name": "Moderator Notes",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-093",
+    "name": "Chest Locator (manual)",
+    "category": "World"
   },
   {
-    "id": "player utilities_094",
-    "name": "Report Template",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-094",
+    "name": "Container Viewer (local)",
+    "category": "World"
   },
   {
-    "id": "player utilities_095",
-    "name": "Event Reminder",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-095",
+    "name": "Block Inspector",
+    "category": "World"
   },
   {
-    "id": "player utilities_096",
-    "name": "Player Activity Notes",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-096",
+    "name": "Chunk Inspector",
+    "category": "World"
   },
   {
-    "id": "player utilities_097",
-    "name": "Pinned Announcements",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-097",
+    "name": "Biome Finder",
+    "category": "World"
   },
   {
-    "id": "player utilities_098",
-    "name": "Session Bookmark",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-098",
+    "name": "Seed Info",
+    "category": "World"
   },
   {
-    "id": "player utilities_099",
-    "name": "Copy Server Details",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-099",
+    "name": "World Info",
+    "category": "World"
   },
   {
-    "id": "player utilities_100",
-    "name": "Share Connection Guide",
-    "category": "Player Utilities",
-    "enabled": false
+    "id": "module-100",
+    "name": "Spawn Coordinates",
+    "category": "World"
   },
   {
-    "id": "world utilities_101",
-    "name": "Coordinate Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-101",
+    "name": "Waypoint Manager",
+    "category": "World"
   },
   {
-    "id": "world utilities_102",
-    "name": "Waypoint Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-102",
+    "name": "Map Pins",
+    "category": "World"
   },
   {
-    "id": "world utilities_103",
-    "name": "Build Checklist",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-103",
+    "name": "Region Notes",
+    "category": "World"
   },
   {
-    "id": "world utilities_104",
-    "name": "Resource Checklist",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-104",
+    "name": "Build Planner",
+    "category": "World"
   },
   {
-    "id": "world utilities_105",
-    "name": "World Session Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-105",
+    "name": "Schematic Viewer",
+    "category": "World"
   },
   {
-    "id": "world utilities_106",
-    "name": "Seed Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-106",
+    "name": "Block Palette",
+    "category": "World"
   },
   {
-    "id": "world utilities_107",
-    "name": "Biome Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-107",
+    "name": "Terrain Preview",
+    "category": "World"
   },
   {
-    "id": "world utilities_108",
+    "id": "module-108",
+    "name": "Heightmap Viewer",
+    "category": "World"
+  },
+  {
+    "id": "module-109",
+    "name": "Light Map",
+    "category": "World"
+  },
+  {
+    "id": "module-110",
+    "name": "Slime Chunk Info",
+    "category": "World"
+  },
+  {
+    "id": "module-111",
+    "name": "Spawnable Area Preview",
+    "category": "World"
+  },
+  {
+    "id": "module-112",
+    "name": "Ore Distribution Guide",
+    "category": "World"
+  },
+  {
+    "id": "module-113",
     "name": "Structure Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "category": "World"
   },
   {
-    "id": "world utilities_109",
-    "name": "Map Link Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-114",
+    "name": "Exploration Log",
+    "category": "World"
   },
   {
-    "id": "world utilities_110",
-    "name": "Exploration Checklist",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-115",
+    "name": "Base Checklist",
+    "category": "World"
   },
   {
-    "id": "world utilities_111",
-    "name": "Screenshot Checklist",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-116",
+    "name": "Chunk Notes",
+    "category": "World"
   },
   {
-    "id": "world utilities_112",
-    "name": "World Backup Reminder",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-117",
+    "name": "World Markers",
+    "category": "World"
   },
   {
-    "id": "world utilities_113",
-    "name": "World Name Labels",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-118",
+    "name": "Nearby Landmark Notes",
+    "category": "World"
   },
   {
-    "id": "world utilities_114",
-    "name": "World Search",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-119",
+    "name": "Portal Calculator",
+    "category": "World"
   },
   {
-    "id": "world utilities_115",
-    "name": "World Tags",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-120",
+    "name": "Coordinate Converter",
+    "category": "World"
   },
   {
-    "id": "world utilities_116",
-    "name": "World Notes Export",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-121",
+    "name": "Distance Calculator",
+    "category": "World"
   },
   {
-    "id": "world utilities_117",
-    "name": "World Notes Import",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-122",
+    "name": "Nether Coordinate Helper",
+    "category": "World"
   },
   {
-    "id": "world utilities_118",
-    "name": "Playtime Notes",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-123",
+    "name": "Map Grid",
+    "category": "World"
   },
   {
-    "id": "world utilities_119",
-    "name": "Project Checklist",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-124",
+    "name": "Region Browser",
+    "category": "World"
   },
   {
-    "id": "world utilities_120",
-    "name": "World Session Bookmark",
-    "category": "World Utilities",
-    "enabled": false
+    "id": "module-125",
+    "name": "Chunk History (manual)",
+    "category": "World"
   },
   {
-    "id": "accessibility_121",
-    "name": "Readable Font",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-126",
+    "name": "World Scanner UI (demo)",
+    "category": "World"
   },
   {
-    "id": "accessibility_122",
-    "name": "Keyboard Navigation",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-127",
+    "name": "AutoTool (demo)",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_123",
-    "name": "Screen Reader Labels",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-128",
+    "name": "Inventory Profiles",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_124",
-    "name": "Focus Highlight",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-129",
+    "name": "Hotbar Profiles",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_125",
-    "name": "Color-Safe Status",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-130",
+    "name": "Quick Notes",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_126",
-    "name": "Reduced Animation",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-131",
+    "name": "Session Timer",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_127",
-    "name": "Large Controls",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-132",
+    "name": "Playtime Tracker",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_128",
-    "name": "Simple Mode",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-133",
+    "name": "Screenshot Notes",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_129",
-    "name": "Persistent Help",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-134",
+    "name": "Clipboard Helper",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_130",
-    "name": "Inline Explanations",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-135",
+    "name": "Command Reference",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_131",
-    "name": "Confirm Destructive Actions",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-136",
+    "name": "Settings Profiles",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_132",
-    "name": "Undo Profile Changes",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-137",
+    "name": "Module Search",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_133",
-    "name": "Autosave Settings",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-138",
+    "name": "Module Categories",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_134",
-    "name": "Clear Error Messages",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-139",
+    "name": "Keybind Reference",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_135",
-    "name": "Accessible Tables",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-140",
+    "name": "Touch Layout Guide",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_136",
-    "name": "Accessible Forms",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-141",
+    "name": "HUD Editor (preview)",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_137",
-    "name": "High Contrast Charts",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-142",
+    "name": "Theme Selector",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_138",
-    "name": "Text-Only Mode",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-143",
+    "name": "Accent Colour",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_139",
-    "name": "Hide Decorative Icons",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-144",
+    "name": "Compact Mode",
+    "category": "Utility"
   },
   {
-    "id": "accessibility_140",
-    "name": "Accessibility Checklist",
-    "category": "Accessibility",
-    "enabled": false
+    "id": "module-145",
+    "name": "Large Text",
+    "category": "Utility"
   },
   {
-    "id": "automation_141",
-    "name": "Auto Refresh Dashboard",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-146",
+    "name": "Left-Handed Layout",
+    "category": "Utility"
   },
   {
-    "id": "automation_142",
-    "name": "Refresh Interval",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-147",
+    "name": "Button Size",
+    "category": "Utility"
   },
   {
-    "id": "automation_143",
-    "name": "Startup Instructions",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-148",
+    "name": "Panel Opacity",
+    "category": "Utility"
   },
   {
-    "id": "automation_144",
-    "name": "Stop Instructions",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-149",
+    "name": "Menu Position",
+    "category": "Utility"
   },
   {
-    "id": "automation_145",
-    "name": "Scheduled Reminder Notes",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-150",
+    "name": "Menu Scale",
+    "category": "Utility"
   },
   {
-    "id": "automation_146",
-    "name": "Profile Startup Selection",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-151",
+    "name": "Profile Export",
+    "category": "Utility"
   },
   {
-    "id": "automation_147",
-    "name": "Diagnostic On Launch",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-152",
+    "name": "Profile Import",
+    "category": "Utility"
   },
   {
-    "id": "automation_148",
-    "name": "Export On Exit",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-153",
+    "name": "Reset Preferences",
+    "category": "Utility"
   },
   {
-    "id": "automation_149",
-    "name": "Session Duration Reminder",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-154",
+    "name": "About Client",
+    "category": "Utility"
   },
   {
-    "id": "automation_150",
-    "name": "Reconnect Checklist",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-155",
+    "name": "Help Guide",
+    "category": "Utility"
   },
   {
-    "id": "automation_151",
-    "name": "Backup Reminder",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-156",
+    "name": "Update Notes",
+    "category": "Utility"
   },
   {
-    "id": "automation_152",
-    "name": "Update Reminder",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-157",
+    "name": "Connection Notes",
+    "category": "Utility"
   },
   {
-    "id": "automation_153",
-    "name": "Connection Checklist",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-158",
+    "name": "Server Notes",
+    "category": "Utility"
   },
   {
-    "id": "automation_154",
-    "name": "Preflight Checklist",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-159",
+    "name": "Friend Notes",
+    "category": "Utility"
   },
   {
-    "id": "automation_155",
-    "name": "Post Session Checklist",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-160",
+    "name": "World Session Notes",
+    "category": "Utility"
   },
   {
-    "id": "automation_156",
-    "name": "Auto Log Rotation",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-161",
+    "name": "Quick Calculator",
+    "category": "Utility"
   },
   {
-    "id": "automation_157",
-    "name": "Log Retention Setting",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-162",
+    "name": "Coordinate Book",
+    "category": "Utility"
   },
   {
-    "id": "automation_158",
-    "name": "Quiet Dashboard",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-163",
+    "name": "Timer Widget",
+    "category": "Utility"
   },
   {
-    "id": "automation_159",
-    "name": "Status Polling",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-164",
+    "name": "Stopwatch",
+    "category": "Utility"
   },
   {
-    "id": "automation_160",
-    "name": "Automation Notes",
-    "category": "Automation",
-    "enabled": false
+    "id": "module-165",
+    "name": "Ping Notes",
+    "category": "Utility"
   },
   {
-    "id": "security_161",
-    "name": "Localhost Dashboard Mode",
-    "category": "Security",
-    "enabled": false
+    "id": "module-166",
+    "name": "FPS Notes",
+    "category": "Utility"
   },
   {
-    "id": "security_162",
-    "name": "LAN Dashboard Mode",
-    "category": "Security",
-    "enabled": false
+    "id": "module-167",
+    "name": "Device Info",
+    "category": "Utility"
   },
   {
-    "id": "security_163",
-    "name": "Dashboard Access Warning",
-    "category": "Security",
-    "enabled": false
+    "id": "module-168",
+    "name": "Battery Display",
+    "category": "Utility"
   },
   {
-    "id": "security_164",
-    "name": "Private Network Reminder",
-    "category": "Security",
-    "enabled": false
+    "id": "module-169",
+    "name": "Touch Test",
+    "category": "Utility"
   },
   {
-    "id": "security_165",
-    "name": "Firewall Checklist",
-    "category": "Security",
-    "enabled": false
+    "id": "module-170",
+    "name": "UI Sound Toggle",
+    "category": "Utility"
   },
   {
-    "id": "security_166",
-    "name": "Trusted Server Notes",
-    "category": "Security",
-    "enabled": false
+    "id": "module-171",
+    "name": "Animation Toggle",
+    "category": "Utility"
   },
   {
-    "id": "security_167",
-    "name": "Profile Data Backup",
-    "category": "Security",
-    "enabled": false
+    "id": "module-172",
+    "name": "Reduced Motion",
+    "category": "Utility"
   },
   {
-    "id": "security_168",
-    "name": "Sensitive Log Warning",
-    "category": "Security",
-    "enabled": false
+    "id": "module-173",
+    "name": "Accessibility Options",
+    "category": "Utility"
   },
   {
-    "id": "security_169",
-    "name": "Clear Recent History",
-    "category": "Security",
-    "enabled": false
+    "id": "module-174",
+    "name": "Privacy Info",
+    "category": "Utility"
   },
   {
-    "id": "security_170",
-    "name": "Clear Saved Profiles",
-    "category": "Security",
-    "enabled": false
+    "id": "module-175",
+    "name": "Credits",
+    "category": "Utility"
   },
   {
-    "id": "security_171",
-    "name": "Configuration Validation",
-    "category": "Security",
-    "enabled": false
+    "id": "module-176",
+    "name": "Custom Module 40",
+    "category": "Utility"
   },
   {
-    "id": "security_172",
-    "name": "Input Validation",
-    "category": "Security",
-    "enabled": false
+    "id": "module-177",
+    "name": "Custom Module 41",
+    "category": "Utility"
   },
   {
-    "id": "security_173",
-    "name": "Safe Defaults",
-    "category": "Security",
-    "enabled": false
+    "id": "module-178",
+    "name": "Custom Module 42",
+    "category": "Utility"
   },
   {
-    "id": "security_174",
-    "name": "No Public Exposure Reminder",
-    "category": "Security",
-    "enabled": false
+    "id": "module-179",
+    "name": "Custom Module 43",
+    "category": "Utility"
   },
   {
-    "id": "security_175",
-    "name": "Permission Checklist",
-    "category": "Security",
-    "enabled": false
+    "id": "module-180",
+    "name": "Custom Module 44",
+    "category": "Utility"
   },
   {
-    "id": "security_176",
-    "name": "Session Privacy Notes",
-    "category": "Security",
-    "enabled": false
+    "id": "module-181",
+    "name": "Custom Module 45",
+    "category": "Utility"
   },
   {
-    "id": "security_177",
-    "name": "Export Review",
-    "category": "Security",
-    "enabled": false
+    "id": "module-182",
+    "name": "Custom Module 46",
+    "category": "Utility"
   },
   {
-    "id": "security_178",
-    "name": "Import Review",
-    "category": "Security",
-    "enabled": false
+    "id": "module-183",
+    "name": "Custom Module 47",
+    "category": "Utility"
   },
   {
-    "id": "security_179",
-    "name": "Security Checklist",
-    "category": "Security",
-    "enabled": false
+    "id": "module-184",
+    "name": "Custom Module 48",
+    "category": "Utility"
   },
   {
-    "id": "security_180",
-    "name": "About Data Storage",
-    "category": "Security",
-    "enabled": false
+    "id": "module-185",
+    "name": "Custom Module 49",
+    "category": "Utility"
   },
   {
-    "id": "miscellaneous_181",
-    "name": "About PROXY CLIENT",
-    "category": "Miscellaneous",
-    "enabled": false
-  },
-  {
-    "id": "miscellaneous_182",
-    "name": "Version Display",
-    "category": "Miscellaneous",
-    "enabled": false
-  },
-  {
-    "id": "miscellaneous_183",
-    "name": "Build Information",
-    "category": "Miscellaneous",
-    "enabled": false
-  },
-  {
-    "id": "miscellaneous_184",
-    "name": "Open Documentation",
-    "category": "Miscellaneous",
-    "enabled": false
-  },
-  {
-    "id": "miscellaneous_185",
-    "name": "Copy Support Bundle",
-    "category": "Miscellaneous",
-    "enabled": false
-  },
-  {
-    "id": "miscellaneous_186",
-    "name": "Feedback Notes",
-    "category": "Miscellaneous",
-    "enabled": false
+    "id": "module-186",
+    "name": "Custom Module 50",
+    "category": "Utility"
   }
 ]
