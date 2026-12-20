@@ -105,7 +105,42 @@ function renderProfiles(){let el=document.getElementById('profileList');if(!stat
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function deleteProfile(id){state.profiles=state.profiles.filter(p=>p.id!==id);save();renderProfiles();toast('Profile deleted')}
 async function copyProfile(id){let p=state.profiles.find(x=>x.id===id);try{await navigator.clipboard.writeText(`${p.name}\\n${p.host}:${p.port}`);toast('Connection details copied')}catch(e){toast(`${p.host}:${p.port}`)}}
-async function loadModules(){try{let r=await fetch('assets/modules.json');moduleDefs=await r.json()}catch(e){moduleDefs=[]}let cats=[...new Set(moduleDefs.map(m=>m.category))];categoryFilter.innerHTML='<option value="">All</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');renderModules();updateCounts()}
+async function loadModules(){
+  const list = document.getElementById('moduleList');
+
+  try {
+    const response = await fetch('./assets/modules.json', {
+      cache: 'no-store'
+    });
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    if (!Array.isArray(data)) {
+      throw new Error('Module data is not an array');
+    }
+
+    moduleDefs = data;
+
+    const cats = [...new Set(moduleDefs.map(m => m.category))];
+
+    categoryFilter.innerHTML =
+      '<option value="">All</option>' +
+      cats.map(c => `<option>${esc(c)}</option>`).join('');
+
+    renderModules();
+    updateCounts();
+
+  } catch (error) {
+    moduleDefs = [];
+    list.innerHTML =
+      `<div class="empty">Could not load modules: ${esc(error.message)}</div>`;
+    console.error('Module loading failed:', error);
+  }
+}
 function renderModules(){let q=moduleSearch.value.toLowerCase(),cat=categoryFilter.value;let filtered=moduleDefs.filter(m=>(!cat||m.category===cat)&&m.name.toLowerCase().includes(q));let groups={};filtered.forEach(m=>(groups[m.category]??=[]).push(m));moduleList.innerHTML=Object.entries(groups).map(([c,items])=>`<div class="cathead">${esc(c)}</div>${items.map(m=>{let on=!!state.modules[m.id];return `<div class="module"><div>${esc(m.name)}<small>Companion utility</small></div><button class="toggle ${on?'on':''}" aria-label="Toggle ${esc(m.name)}" aria-pressed="${on}" onclick="toggleModule('${m.id}')"></button></div>`}).join('')}`).join('')||'<div class="empty">No matching modules.</div>';updateCounts()}
 function toggleModule(id){state.modules[id]=!state.modules[id];save();renderModules()}
 function saveSetting(k,v){state.settings[k]=v;save();toast('Preference saved')}
