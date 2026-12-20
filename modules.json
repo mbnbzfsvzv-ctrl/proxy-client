@@ -1,0 +1,932 @@
+[
+  {
+    "id": "module-001",
+    "name": "Fly",
+    "category": "PvP"
+  },
+  {
+    "id": "module-002",
+    "name": "KillAura",
+    "category": "PvP"
+  },
+  {
+    "id": "module-003",
+    "name": "AimAssist",
+    "category": "PvP"
+  },
+  {
+    "id": "module-004",
+    "name": "AutoClicker",
+    "category": "PvP"
+  },
+  {
+    "id": "module-005",
+    "name": "Reach",
+    "category": "PvP"
+  },
+  {
+    "id": "module-006",
+    "name": "Velocity",
+    "category": "PvP"
+  },
+  {
+    "id": "module-007",
+    "name": "Criticals",
+    "category": "PvP"
+  },
+  {
+    "id": "module-008",
+    "name": "Hitbox",
+    "category": "PvP"
+  },
+  {
+    "id": "module-009",
+    "name": "AntiKnockback",
+    "category": "PvP"
+  },
+  {
+    "id": "module-010",
+    "name": "AutoSprint",
+    "category": "PvP"
+  },
+  {
+    "id": "module-011",
+    "name": "TargetHUD",
+    "category": "PvP"
+  },
+  {
+    "id": "module-012",
+    "name": "ComboCounter",
+    "category": "PvP"
+  },
+  {
+    "id": "module-013",
+    "name": "CPSCounter",
+    "category": "PvP"
+  },
+  {
+    "id": "module-014",
+    "name": "AttackIndicator",
+    "category": "PvP"
+  },
+  {
+    "id": "module-015",
+    "name": "HitSound",
+    "category": "PvP"
+  },
+  {
+    "id": "module-016",
+    "name": "Crosshair",
+    "category": "PvP"
+  },
+  {
+    "id": "module-017",
+    "name": "ToggleSprint",
+    "category": "PvP"
+  },
+  {
+    "id": "module-018",
+    "name": "SprintReset",
+    "category": "PvP"
+  },
+  {
+    "id": "module-019",
+    "name": "WTap Display",
+    "category": "PvP"
+  },
+  {
+    "id": "module-020",
+    "name": "STap Display",
+    "category": "PvP"
+  },
+  {
+    "id": "module-021",
+    "name": "PotionStatus",
+    "category": "PvP"
+  },
+  {
+    "id": "module-022",
+    "name": "ArmorStatus",
+    "category": "PvP"
+  },
+  {
+    "id": "module-023",
+    "name": "DurabilityAlert",
+    "category": "PvP"
+  },
+  {
+    "id": "module-024",
+    "name": "TotemCounter",
+    "category": "PvP"
+  },
+  {
+    "id": "module-025",
+    "name": "PearlCooldown",
+    "category": "PvP"
+  },
+  {
+    "id": "module-026",
+    "name": "GappleTimer",
+    "category": "PvP"
+  },
+  {
+    "id": "module-027",
+    "name": "CombatTimer",
+    "category": "PvP"
+  },
+  {
+    "id": "module-028",
+    "name": "OpponentInfo",
+    "category": "PvP"
+  },
+  {
+    "id": "module-029",
+    "name": "HitMarker",
+    "category": "PvP"
+  },
+  {
+    "id": "module-030",
+    "name": "PvP HUD",
+    "category": "PvP"
+  },
+  {
+    "id": "module-031",
+    "name": "X-Ray",
+    "category": "Visual"
+  },
+  {
+    "id": "module-032",
+    "name": "ESP",
+    "category": "Visual"
+  },
+  {
+    "id": "module-033",
+    "name": "Tracers",
+    "category": "Visual"
+  },
+  {
+    "id": "module-034",
+    "name": "NameTags",
+    "category": "Visual"
+  },
+  {
+    "id": "module-035",
+    "name": "Fullbright",
+    "category": "Visual"
+  },
+  {
+    "id": "module-036",
+    "name": "EntityHighlight",
+    "category": "Visual"
+  },
+  {
+    "id": "module-037",
+    "name": "StorageESP",
+    "category": "Visual"
+  },
+  {
+    "id": "module-038",
+    "name": "PlayerESP",
+    "category": "Visual"
+  },
+  {
+    "id": "module-039",
+    "name": "MobESP",
+    "category": "Visual"
+  },
+  {
+    "id": "module-040",
+    "name": "ItemESP",
+    "category": "Visual"
+  },
+  {
+    "id": "module-041",
+    "name": "DroppedItemLabels",
+    "category": "Visual"
+  },
+  {
+    "id": "module-042",
+    "name": "HealthTags",
+    "category": "Visual"
+  },
+  {
+    "id": "module-043",
+    "name": "DistanceTags",
+    "category": "Visual"
+  },
+  {
+    "id": "module-044",
+    "name": "DirectionArrows",
+    "category": "Visual"
+  },
+  {
+    "id": "module-045",
+    "name": "WaypointBeams",
+    "category": "Visual"
+  },
+  {
+    "id": "module-046",
+    "name": "ChunkBorders",
+    "category": "Visual"
+  },
+  {
+    "id": "module-047",
+    "name": "LightLevel",
+    "category": "Visual"
+  },
+  {
+    "id": "module-048",
+    "name": "CaveOverlay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-049",
+    "name": "OreOverlay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-050",
+    "name": "BlockOutlines",
+    "category": "Visual"
+  },
+  {
+    "id": "module-051",
+    "name": "CustomCrosshair",
+    "category": "Visual"
+  },
+  {
+    "id": "module-052",
+    "name": "DamageTint",
+    "category": "Visual"
+  },
+  {
+    "id": "module-053",
+    "name": "LowFire",
+    "category": "Visual"
+  },
+  {
+    "id": "module-054",
+    "name": "ClearWater",
+    "category": "Visual"
+  },
+  {
+    "id": "module-055",
+    "name": "NoHurtCam",
+    "category": "Visual"
+  },
+  {
+    "id": "module-056",
+    "name": "CameraView",
+    "category": "Visual"
+  },
+  {
+    "id": "module-057",
+    "name": "Zoom",
+    "category": "Visual"
+  },
+  {
+    "id": "module-058",
+    "name": "Coordinates",
+    "category": "Visual"
+  },
+  {
+    "id": "module-059",
+    "name": "CompassHUD",
+    "category": "Visual"
+  },
+  {
+    "id": "module-060",
+    "name": "Keystrokes",
+    "category": "Visual"
+  },
+  {
+    "id": "module-061",
+    "name": "FPSDisplay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-062",
+    "name": "PingDisplay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-063",
+    "name": "BiomeDisplay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-064",
+    "name": "ClockDisplay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-065",
+    "name": "WeatherDisplay",
+    "category": "Visual"
+  },
+  {
+    "id": "module-066",
+    "name": "StatusEffects",
+    "category": "Visual"
+  },
+  {
+    "id": "module-067",
+    "name": "ArmorHUD",
+    "category": "Visual"
+  },
+  {
+    "id": "module-068",
+    "name": "InventoryHUD",
+    "category": "Visual"
+  },
+  {
+    "id": "module-069",
+    "name": "DurabilityHUD",
+    "category": "Visual"
+  },
+  {
+    "id": "module-070",
+    "name": "ScoreboardHUD",
+    "category": "Visual"
+  },
+  {
+    "id": "module-071",
+    "name": "BossBarHUD",
+    "category": "Visual"
+  },
+  {
+    "id": "module-072",
+    "name": "MinimalParticles",
+    "category": "Visual"
+  },
+  {
+    "id": "module-073",
+    "name": "ParticlePreview",
+    "category": "Visual"
+  },
+  {
+    "id": "module-074",
+    "name": "CustomNametags",
+    "category": "Visual"
+  },
+  {
+    "id": "module-075",
+    "name": "EntityBoxes",
+    "category": "Visual"
+  },
+  {
+    "id": "module-076",
+    "name": "LineOfSightIndicator",
+    "category": "Visual"
+  },
+  {
+    "id": "module-077",
+    "name": "ScreenInfo",
+    "category": "Visual"
+  },
+  {
+    "id": "module-078",
+    "name": "VisualProfiles",
+    "category": "Visual"
+  },
+  {
+    "id": "module-079",
+    "name": "BaseFinder",
+    "category": "World"
+  },
+  {
+    "id": "module-080",
+    "name": "Chunk Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-081",
+    "name": "Sus Chunk Detector",
+    "category": "World"
+  },
+  {
+    "id": "module-082",
+    "name": "Cave Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-083",
+    "name": "Ore Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-084",
+    "name": "Player Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-085",
+    "name": "Structure Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-086",
+    "name": "Spawner Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-087",
+    "name": "Portal Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-088",
+    "name": "Village Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-089",
+    "name": "Stronghold Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-090",
+    "name": "Ancient City Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-091",
+    "name": "Trail Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-092",
+    "name": "Unusual Block Detector",
+    "category": "World"
+  },
+  {
+    "id": "module-093",
+    "name": "Chest Locator (manual)",
+    "category": "World"
+  },
+  {
+    "id": "module-094",
+    "name": "Container Viewer (local)",
+    "category": "World"
+  },
+  {
+    "id": "module-095",
+    "name": "Block Inspector",
+    "category": "World"
+  },
+  {
+    "id": "module-096",
+    "name": "Chunk Inspector",
+    "category": "World"
+  },
+  {
+    "id": "module-097",
+    "name": "Biome Finder",
+    "category": "World"
+  },
+  {
+    "id": "module-098",
+    "name": "Seed Info",
+    "category": "World"
+  },
+  {
+    "id": "module-099",
+    "name": "World Info",
+    "category": "World"
+  },
+  {
+    "id": "module-100",
+    "name": "Spawn Coordinates",
+    "category": "World"
+  },
+  {
+    "id": "module-101",
+    "name": "Waypoint Manager",
+    "category": "World"
+  },
+  {
+    "id": "module-102",
+    "name": "Map Pins",
+    "category": "World"
+  },
+  {
+    "id": "module-103",
+    "name": "Region Notes",
+    "category": "World"
+  },
+  {
+    "id": "module-104",
+    "name": "Build Planner",
+    "category": "World"
+  },
+  {
+    "id": "module-105",
+    "name": "Schematic Viewer",
+    "category": "World"
+  },
+  {
+    "id": "module-106",
+    "name": "Block Palette",
+    "category": "World"
+  },
+  {
+    "id": "module-107",
+    "name": "Terrain Preview",
+    "category": "World"
+  },
+  {
+    "id": "module-108",
+    "name": "Heightmap Viewer",
+    "category": "World"
+  },
+  {
+    "id": "module-109",
+    "name": "Light Map",
+    "category": "World"
+  },
+  {
+    "id": "module-110",
+    "name": "Slime Chunk Info",
+    "category": "World"
+  },
+  {
+    "id": "module-111",
+    "name": "Spawnable Area Preview",
+    "category": "World"
+  },
+  {
+    "id": "module-112",
+    "name": "Ore Distribution Guide",
+    "category": "World"
+  },
+  {
+    "id": "module-113",
+    "name": "Structure Notes",
+    "category": "World"
+  },
+  {
+    "id": "module-114",
+    "name": "Exploration Log",
+    "category": "World"
+  },
+  {
+    "id": "module-115",
+    "name": "Base Checklist",
+    "category": "World"
+  },
+  {
+    "id": "module-116",
+    "name": "Chunk Notes",
+    "category": "World"
+  },
+  {
+    "id": "module-117",
+    "name": "World Markers",
+    "category": "World"
+  },
+  {
+    "id": "module-118",
+    "name": "Nearby Landmark Notes",
+    "category": "World"
+  },
+  {
+    "id": "module-119",
+    "name": "Portal Calculator",
+    "category": "World"
+  },
+  {
+    "id": "module-120",
+    "name": "Coordinate Converter",
+    "category": "World"
+  },
+  {
+    "id": "module-121",
+    "name": "Distance Calculator",
+    "category": "World"
+  },
+  {
+    "id": "module-122",
+    "name": "Nether Coordinate Helper",
+    "category": "World"
+  },
+  {
+    "id": "module-123",
+    "name": "Map Grid",
+    "category": "World"
+  },
+  {
+    "id": "module-124",
+    "name": "Region Browser",
+    "category": "World"
+  },
+  {
+    "id": "module-125",
+    "name": "Chunk History (manual)",
+    "category": "World"
+  },
+  {
+    "id": "module-126",
+    "name": "World Scanner UI (demo)",
+    "category": "World"
+  },
+  {
+    "id": "module-127",
+    "name": "AutoTool (demo)",
+    "category": "Utility"
+  },
+  {
+    "id": "module-128",
+    "name": "Inventory Profiles",
+    "category": "Utility"
+  },
+  {
+    "id": "module-129",
+    "name": "Hotbar Profiles",
+    "category": "Utility"
+  },
+  {
+    "id": "module-130",
+    "name": "Quick Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-131",
+    "name": "Session Timer",
+    "category": "Utility"
+  },
+  {
+    "id": "module-132",
+    "name": "Playtime Tracker",
+    "category": "Utility"
+  },
+  {
+    "id": "module-133",
+    "name": "Screenshot Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-134",
+    "name": "Clipboard Helper",
+    "category": "Utility"
+  },
+  {
+    "id": "module-135",
+    "name": "Command Reference",
+    "category": "Utility"
+  },
+  {
+    "id": "module-136",
+    "name": "Settings Profiles",
+    "category": "Utility"
+  },
+  {
+    "id": "module-137",
+    "name": "Module Search",
+    "category": "Utility"
+  },
+  {
+    "id": "module-138",
+    "name": "Module Categories",
+    "category": "Utility"
+  },
+  {
+    "id": "module-139",
+    "name": "Keybind Reference",
+    "category": "Utility"
+  },
+  {
+    "id": "module-140",
+    "name": "Touch Layout Guide",
+    "category": "Utility"
+  },
+  {
+    "id": "module-141",
+    "name": "HUD Editor (preview)",
+    "category": "Utility"
+  },
+  {
+    "id": "module-142",
+    "name": "Theme Selector",
+    "category": "Utility"
+  },
+  {
+    "id": "module-143",
+    "name": "Accent Colour",
+    "category": "Utility"
+  },
+  {
+    "id": "module-144",
+    "name": "Compact Mode",
+    "category": "Utility"
+  },
+  {
+    "id": "module-145",
+    "name": "Large Text",
+    "category": "Utility"
+  },
+  {
+    "id": "module-146",
+    "name": "Left-Handed Layout",
+    "category": "Utility"
+  },
+  {
+    "id": "module-147",
+    "name": "Button Size",
+    "category": "Utility"
+  },
+  {
+    "id": "module-148",
+    "name": "Panel Opacity",
+    "category": "Utility"
+  },
+  {
+    "id": "module-149",
+    "name": "Menu Position",
+    "category": "Utility"
+  },
+  {
+    "id": "module-150",
+    "name": "Menu Scale",
+    "category": "Utility"
+  },
+  {
+    "id": "module-151",
+    "name": "Profile Export",
+    "category": "Utility"
+  },
+  {
+    "id": "module-152",
+    "name": "Profile Import",
+    "category": "Utility"
+  },
+  {
+    "id": "module-153",
+    "name": "Reset Preferences",
+    "category": "Utility"
+  },
+  {
+    "id": "module-154",
+    "name": "About Client",
+    "category": "Utility"
+  },
+  {
+    "id": "module-155",
+    "name": "Help Guide",
+    "category": "Utility"
+  },
+  {
+    "id": "module-156",
+    "name": "Update Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-157",
+    "name": "Connection Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-158",
+    "name": "Server Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-159",
+    "name": "Friend Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-160",
+    "name": "World Session Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-161",
+    "name": "Quick Calculator",
+    "category": "Utility"
+  },
+  {
+    "id": "module-162",
+    "name": "Coordinate Book",
+    "category": "Utility"
+  },
+  {
+    "id": "module-163",
+    "name": "Timer Widget",
+    "category": "Utility"
+  },
+  {
+    "id": "module-164",
+    "name": "Stopwatch",
+    "category": "Utility"
+  },
+  {
+    "id": "module-165",
+    "name": "Ping Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-166",
+    "name": "FPS Notes",
+    "category": "Utility"
+  },
+  {
+    "id": "module-167",
+    "name": "Device Info",
+    "category": "Utility"
+  },
+  {
+    "id": "module-168",
+    "name": "Battery Display",
+    "category": "Utility"
+  },
+  {
+    "id": "module-169",
+    "name": "Touch Test",
+    "category": "Utility"
+  },
+  {
+    "id": "module-170",
+    "name": "UI Sound Toggle",
+    "category": "Utility"
+  },
+  {
+    "id": "module-171",
+    "name": "Animation Toggle",
+    "category": "Utility"
+  },
+  {
+    "id": "module-172",
+    "name": "Reduced Motion",
+    "category": "Utility"
+  },
+  {
+    "id": "module-173",
+    "name": "Accessibility Options",
+    "category": "Utility"
+  },
+  {
+    "id": "module-174",
+    "name": "Privacy Info",
+    "category": "Utility"
+  },
+  {
+    "id": "module-175",
+    "name": "Credits",
+    "category": "Utility"
+  },
+  {
+    "id": "module-176",
+    "name": "Custom Module 40",
+    "category": "Utility"
+  },
+  {
+    "id": "module-177",
+    "name": "Custom Module 41",
+    "category": "Utility"
+  },
+  {
+    "id": "module-178",
+    "name": "Custom Module 42",
+    "category": "Utility"
+  },
+  {
+    "id": "module-179",
+    "name": "Custom Module 43",
+    "category": "Utility"
+  },
+  {
+    "id": "module-180",
+    "name": "Custom Module 44",
+    "category": "Utility"
+  },
+  {
+    "id": "module-181",
+    "name": "Custom Module 45",
+    "category": "Utility"
+  },
+  {
+    "id": "module-182",
+    "name": "Custom Module 46",
+    "category": "Utility"
+  },
+  {
+    "id": "module-183",
+    "name": "Custom Module 47",
+    "category": "Utility"
+  },
+  {
+    "id": "module-184",
+    "name": "Custom Module 48",
+    "category": "Utility"
+  },
+  {
+    "id": "module-185",
+    "name": "Custom Module 49",
+    "category": "Utility"
+  },
+  {
+    "id": "module-186",
+    "name": "Custom Module 50",
+    "category": "Utility"
+  }
+]
